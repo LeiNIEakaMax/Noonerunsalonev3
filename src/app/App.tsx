@@ -9,9 +9,9 @@ import {
   publicAnonKey,
 } from "./utils/supabase/info";
 import { Plus } from "lucide-react";
-import errorImage from "figma:asset/db9decd47b4e7ebd53bdee4f39a5e4e662b73128.png";
-import faviconImage from "figma:asset/d544b541e3d7a2494f5673b016cfc3a842a7f22d.png";
-import defaultEventImage from "figma:asset/bbef7db76f3553555c686d773d458b288255fc93.png";
+import errorImage from "../assets/db9decd47b4e7ebd53bdee4f39a5e4e662b73128.png";
+import faviconImage from "../assets/d544b541e3d7a2494f5673b016cfc3a842a7f22d.png";
+import defaultEventImage from "../assets/bbef7db76f3553555c686d773d458b288255fc93.png";
 
 import { AboutPage5 } from "./components/AboutPage5";
 import { Footer } from "./components/Footer";
@@ -419,7 +419,7 @@ function App() {
 
   return (
     <div className="h-screen flex flex-col bg-brand-blue">
-      <GoogleAnalytics />
+      {import.meta.env.PROD && <GoogleAnalytics />}
       {/* Header transition wrapper: 300ms ease-in-out */}
       <div
         className="transition-all duration-300 ease-in-out relative z-50"
