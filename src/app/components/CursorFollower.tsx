@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import placeholderImage from 'figma:asset/bbef7db76f3553555c686d773d458b288255fc93.png';
+import placeholderImage from '../../assets/bbef7db76f3553555c686d773d458b288255fc93.png';
 
 interface CursorFollowerProps {
   activeImage: string | null;

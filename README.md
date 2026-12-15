@@ -1,11 +1,11 @@
+# forthesharedexperience
 
-  # forthesharedexperience
+Source for forthesharedexperience.ca. Originally built in Figma Make; this repo is now the source of truth.
 
-  This is a code bundle for forthesharedexperience. The original project is available at https://www.figma.com/design/YJiL1cnnvmOFKt9cV2aBfy/forthesharedexperience.
+```bash
+npm install
+npm run dev
+npm run build
+```
 
-  ## Running the code
-
-  Run `npm i` to install the dependencies.
-
-  Run `npm run dev` to start the development server.
-  
+See [CLAUDE.md](CLAUDE.md) for the stack, layout and rules.

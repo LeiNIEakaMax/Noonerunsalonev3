@@ -2,7 +2,7 @@ import { X } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import type { Event } from '../App';
 import svgPaths from '../imports/svg-o4wz1nx3e0';
-import placeholderImage from 'figma:asset/bbef7db76f3553555c686d773d458b288255fc93.png';
+import placeholderImage from '../../assets/bbef7db76f3553555c686d773d458b288255fc93.png';
 import { createPortal } from 'react-dom';
 
 interface EventDetailModalProps {

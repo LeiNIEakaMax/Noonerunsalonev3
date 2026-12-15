@@ -1,4 +1,4 @@
-import imgPhoto from "figma:asset/db9decd47b4e7ebd53bdee4f39a5e4e662b73128.png";
+import imgPhoto from "../../assets/db9decd47b4e7ebd53bdee4f39a5e4e662b73128.png";
 
 interface NotFoundPageProps {
   onBackToHome?: () => void;

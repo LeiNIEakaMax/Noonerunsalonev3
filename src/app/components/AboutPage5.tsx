@@ -1,13 +1,11 @@
 import { Footer } from './Footer';
-import imgImage151 from "figma:asset/906ad088b942773fac8296d53a23f1c97c8c5f5d.png";
-import imgImage149 from "figma:asset/68e5c7c8f7711b48a6a5493466dec5ea6cd07117.png";
-import imgImage155 from "figma:asset/7af666c36f6530f741fc490ad049db5163f2b54c.png";
-import imgImage150 from "figma:asset/d5e389064278186581e29f26b5a0a531b29cc156.png";
-import imgImage156 from "figma:asset/fcd64027c75809f9879c6297db79cdeac2043943.png";
-import imgImage154 from "figma:asset/92de032dfb9b45c76c13e7faa39c3cdbd3ce3194.png";
-import imgImage152 from "figma:asset/ec5db550a2ecf21f957443c2512ebd811485d667.png";
-import imgImage153 from "figma:asset/bdc534bc27bd87fb58efe63aa18236a1891cc94d.png";
-import imgImage157 from "figma:asset/fe6f482de8affa76409926caae9714ef30e8a733.png";
+import imgImage151 from "../../assets/906ad088b942773fac8296d53a23f1c97c8c5f5d.png";
+import imgImage149 from "../../assets/68e5c7c8f7711b48a6a5493466dec5ea6cd07117.png";
+import imgImage155 from "../../assets/7af666c36f6530f741fc490ad049db5163f2b54c.png";
+import imgImage150 from "../../assets/d5e389064278186581e29f26b5a0a531b29cc156.png";
+import imgImage152 from "../../assets/ec5db550a2ecf21f957443c2512ebd811485d667.png";
+import imgImage153 from "../../assets/bdc534bc27bd87fb58efe63aa18236a1891cc94d.png";
+import imgImage157 from "../../assets/fe6f482de8affa76409926caae9714ef30e8a733.png";
 
 interface AboutPage5Props {
   onBack?: () => void;
